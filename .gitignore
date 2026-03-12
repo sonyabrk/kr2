@@ -1,21 +1,28 @@
-# Виртуальные окружения Python
+# Виртуальные окружения
 venv/
-.venv/
 env/
-.env/
+.venv/
 
-# Python кэш
+# Python
 __pycache__/
 *.py[cod]
 *$py.class
 *.so
-
-# Файлы компиляции
-*.pyd
-*.pyo
-
-# macOS
-.DS_Store
+.Python
+env/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
 
 # IDE
 .idea/
@@ -23,9 +30,8 @@ __pycache__/
 *.swp
 *.swo
 
-# Логи
-*.log
+# macOS
+.DS_Store
 
-# Временные файлы
-*.tmp
-*.temp
+# Environment variables
+.env
